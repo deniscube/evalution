@@ -1,0 +1,26 @@
+/* Couleur de fond de la page */
+body {
+    background-color: lightgray;
+}
+
+/* Style du paragraphe */
+.highlight {
+    color: blue;
+    font-weight: bold;
+}
+
+
+li {
+    color: green;
+}
+
+
+.special {
+    border: 2px solid black;
+    background-color: gray;
+}
+
+
+#premier {
+    background-color: yellow;
+}
